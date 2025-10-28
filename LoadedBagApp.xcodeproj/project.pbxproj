@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		64815A5B2EA3EB3A0027FEEB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A512EA3EB3A0027FEEB /* AppDelegate.swift */; };
+		64815A5C2EA3EB3A0027FEEB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A582EA3EB3A0027FEEB /* SceneDelegate.swift */; };
+		64815A5D2EA3EB3A0027FEEB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A592EA3EB3A0027FEEB /* ViewController.swift */; };
+		64815A5E2EA3EB3A0027FEEB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 64815A522EA3EB3A0027FEEB /* Assets.xcassets */; };
+		64815A602EA3EB3A0027FEEB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 64815A552EA3EB3A0027FEEB /* LaunchScreen.storyboard */; };
+		64815A612EA3EB3A0027FEEB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 64815A572EA3EB3A0027FEEB /* Main.storyboard */; };
+		64815A652EA3EC5A0027FEEB /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A642EA3EC5A0027FEEB /* SettingsViewModel.swift */; };
+		64815A672EA3EC660027FEEB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A662EA3EC660027FEEB /* OnboardingView.swift */; };
+		64815A692EA3EC710027FEEB /* SavedBagsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A682EA3EC710027FEEB /* SavedBagsViewModel.swift */; };
+		64815A6B2EA3EC7D0027FEEB /* SavedBagsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A6A2EA3EC7D0027FEEB /* SavedBagsView.swift */; };
+		64815A6D2EA3EC990027FEEB /* EditBagViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A6C2EA3EC990027FEEB /* EditBagViewModel.swift */; };
+		64815A6F2EA3ECDC0027FEEB /* EditBagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A6E2EA3ECDC0027FEEB /* EditBagView.swift */; };
+		64815A712EA3ED430027FEEB /* AddItemPopupViewForEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A702EA3ED430027FEEB /* AddItemPopupViewForEditing.swift */; };
+		64815A732EA3ED500027FEEB /* CurrentBagViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A722EA3ED500027FEEB /* CurrentBagViewModel.swift */; };
+		64815A752EA3ED5E0027FEEB /* CurrentBagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A742EA3ED5E0027FEEB /* CurrentBagView.swift */; };
+		64815A772EA3ED6A0027FEEB /* ItemObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A762EA3ED6A0027FEEB /* ItemObject.swift */; };
+		64815A792EA3ED750027FEEB /* RealmManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A782EA3ED750027FEEB /* RealmManager.swift */; };
+		64815A7B2EA3ED810027FEEB /* TrainingType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A7A2EA3ED810027FEEB /* TrainingType.swift */; };
+		64815A7D2EA3ED910027FEEB /* BagItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A7C2EA3ED910027FEEB /* BagItem.swift */; };
+		64815A7F2EA3ED9D0027FEEB /* TrainingBagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A7E2EA3ED9D0027FEEB /* TrainingBagView.swift */; };
+		64815A812EA3EDAB0027FEEB /* AddItemPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A802EA3EDAB0027FEEB /* AddItemPopupView.swift */; };
+		64815A832EA3EDB70027FEEB /* SaveBagPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A822EA3EDB70027FEEB /* SaveBagPopupView.swift */; };
+		64815A852EA3EDC30027FEEB /* ChooseTrainingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A842EA3EDC30027FEEB /* ChooseTrainingViewModel.swift */; };
+		64815A872EA3EDCE0027FEEB /* ChooseTrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A862EA3EDCE0027FEEB /* ChooseTrainingView.swift */; };
+		64815A892EA3EDDB0027FEEB /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64815A882EA3EDDB0027FEEB /* MainView.swift */; };
+		64815A8C2EA3EE240027FEEB /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 64815A8B2EA3EE240027FEEB /* RealmSwift */; };
+		64815A8D2EA3EEDA0027FEEB /* RealmSwift in Embed Frameworks */ = {isa = PBXBuildFile; productRef = 64815A8B2EA3EE240027FEEB /* RealmSwift */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		64815A8E2EA3EEDA0027FEEB /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				64815A8D2EA3EEDA0027FEEB /* RealmSwift in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		64815A392EA3EB2A0027FEEB /* LoadedBagApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LoadedBagApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		64815A512EA3EB3A0027FEEB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		64815A522EA3EB3A0027FEEB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		64815A532EA3EB3A0027FEEB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		64815A542EA3EB3A0027FEEB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		64815A562EA3EB3A0027FEEB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		64815A582EA3EB3A0027FEEB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		64815A592EA3EB3A0027FEEB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		64815A642EA3EC5A0027FEEB /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		64815A662EA3EC660027FEEB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		64815A682EA3EC710027FEEB /* SavedBagsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedBagsViewModel.swift; sourceTree = "<group>"; };
+		64815A6A2EA3EC7D0027FEEB /* SavedBagsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedBagsView.swift; sourceTree = "<group>"; };
+		64815A6C2EA3EC990027FEEB /* EditBagViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditBagViewModel.swift; sourceTree = "<group>"; };
+		64815A6E2EA3ECDC0027FEEB /* EditBagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditBagView.swift; sourceTree = "<group>"; };
+		64815A702EA3ED430027FEEB /* AddItemPopupViewForEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddItemPopupViewForEditing.swift; sourceTree = "<group>"; };
+		64815A722EA3ED500027FEEB /* CurrentBagViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentBagViewModel.swift; sourceTree = "<group>"; };
+		64815A742EA3ED5E0027FEEB /* CurrentBagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentBagView.swift; sourceTree = "<group>"; };
+		64815A762EA3ED6A0027FEEB /* ItemObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemObject.swift; sourceTree = "<group>"; };
+		64815A782EA3ED750027FEEB /* RealmManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmManager.swift; sourceTree = "<group>"; };
+		64815A7A2EA3ED810027FEEB /* TrainingType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingType.swift; sourceTree = "<group>"; };
+		64815A7C2EA3ED910027FEEB /* BagItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BagItem.swift; sourceTree = "<group>"; };
+		64815A7E2EA3ED9D0027FEEB /* TrainingBagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingBagView.swift; sourceTree = "<group>"; };
+		64815A802EA3EDAB0027FEEB /* AddItemPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddItemPopupView.swift; sourceTree = "<group>"; };
+		64815A822EA3EDB70027FEEB /* SaveBagPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveBagPopupView.swift; sourceTree = "<group>"; };
+		64815A842EA3EDC30027FEEB /* ChooseTrainingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseTrainingViewModel.swift; sourceTree = "<group>"; };
+		64815A862EA3EDCE0027FEEB /* ChooseTrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseTrainingView.swift; sourceTree = "<group>"; };
+		64815A882EA3EDDB0027FEEB /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		64815A362EA3EB2A0027FEEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64815A8C2EA3EE240027FEEB /* RealmSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		64815A302EA3EB2A0027FEEB = {
+			isa = PBXGroup;
+			children = (
+				64815A5A2EA3EB3A0027FEEB /* LoadedBagApp */,
+				64815A3A2EA3EB2A0027FEEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		64815A3A2EA3EB2A0027FEEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				64815A392EA3EB2A0027FEEB /* LoadedBagApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		64815A5A2EA3EB3A0027FEEB /* LoadedBagApp */ = {
+			isa = PBXGroup;
+			children = (
+				64815A632EA3EB510027FEEB /* Code */,
+				64815A622EA3EB440027FEEB /* MainGr */,
+				64815A522EA3EB3A0027FEEB /* Assets.xcassets */,
+				64815A532EA3EB3A0027FEEB /* Info.plist */,
+				64815A552EA3EB3A0027FEEB /* LaunchScreen.storyboard */,
+				64815A572EA3EB3A0027FEEB /* Main.storyboard */,
+			);
+			path = LoadedBagApp;
+			sourceTree = "<group>";
+		};
+		64815A622EA3EB440027FEEB /* MainGr */ = {
+			isa = PBXGroup;
+			children = (
+				64815A512EA3EB3A0027FEEB /* AppDelegate.swift */,
+				64815A582EA3EB3A0027FEEB /* SceneDelegate.swift */,
+				64815A592EA3EB3A0027FEEB /* ViewController.swift */,
+			);
+			path = MainGr;
+			sourceTree = "<group>";
+		};
+		64815A632EA3EB510027FEEB /* Code */ = {
+			isa = PBXGroup;
+			children = (
+				64815A642EA3EC5A0027FEEB /* SettingsViewModel.swift */,
+				64815A662EA3EC660027FEEB /* OnboardingView.swift */,
+				64815A682EA3EC710027FEEB /* SavedBagsViewModel.swift */,
+				64815A6A2EA3EC7D0027FEEB /* SavedBagsView.swift */,
+				64815A6C2EA3EC990027FEEB /* EditBagViewModel.swift */,
+				64815A6E2EA3ECDC0027FEEB /* EditBagView.swift */,
+				64815A702EA3ED430027FEEB /* AddItemPopupViewForEditing.swift */,
+				64815A722EA3ED500027FEEB /* CurrentBagViewModel.swift */,
+				64815A742EA3ED5E0027FEEB /* CurrentBagView.swift */,
+				64815A762EA3ED6A0027FEEB /* ItemObject.swift */,
+				64815A782EA3ED750027FEEB /* RealmManager.swift */,
+				64815A7A2EA3ED810027FEEB /* TrainingType.swift */,
+				64815A7C2EA3ED910027FEEB /* BagItem.swift */,
+				64815A7E2EA3ED9D0027FEEB /* TrainingBagView.swift */,
+				64815A802EA3EDAB0027FEEB /* AddItemPopupView.swift */,
+				64815A822EA3EDB70027FEEB /* SaveBagPopupView.swift */,
+				64815A842EA3EDC30027FEEB /* ChooseTrainingViewModel.swift */,
+				64815A862EA3EDCE0027FEEB /* ChooseTrainingView.swift */,
+				64815A882EA3EDDB0027FEEB /* MainView.swift */,
+			);
+			path = Code;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		64815A382EA3EB2A0027FEEB /* LoadedBagApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64815A4C2EA3EB2B0027FEEB /* Build configuration list for PBXNativeTarget "LoadedBagApp" */;
+			buildPhases = (
+				64815A352EA3EB2A0027FEEB /* Sources */,
+				64815A362EA3EB2A0027FEEB /* Frameworks */,
+				64815A372EA3EB2A0027FEEB /* Resources */,
+				64815A8E2EA3EEDA0027FEEB /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LoadedBagApp;
+			packageProductDependencies = (
+				64815A8B2EA3EE240027FEEB /* RealmSwift */,
+			);
+			productName = LoadedBagApp;
+			productReference = 64815A392EA3EB2A0027FEEB /* LoadedBagApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		64815A312EA3EB2A0027FEEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					64815A382EA3EB2A0027FEEB = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 64815A342EA3EB2A0027FEEB /* Build configuration list for PBXProject "LoadedBagApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 64815A302EA3EB2A0027FEEB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				64815A8A2EA3EE240027FEEB /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 64815A3A2EA3EB2A0027FEEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				64815A382EA3EB2A0027FEEB /* LoadedBagApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		64815A372EA3EB2A0027FEEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64815A5E2EA3EB3A0027FEEB /* Assets.xcassets in Resources */,
+				64815A602EA3EB3A0027FEEB /* LaunchScreen.storyboard in Resources */,
+				64815A612EA3EB3A0027FEEB /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		64815A352EA3EB2A0027FEEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64815A5B2EA3EB3A0027FEEB /* AppDelegate.swift in Sources */,
+				64815A7D2EA3ED910027FEEB /* BagItem.swift in Sources */,
+				64815A7B2EA3ED810027FEEB /* TrainingType.swift in Sources */,
+				64815A772EA3ED6A0027FEEB /* ItemObject.swift in Sources */,
+				64815A692EA3EC710027FEEB /* SavedBagsViewModel.swift in Sources */,
+				64815A852EA3EDC30027FEEB /* ChooseTrainingViewModel.swift in Sources */,
+				64815A6F2EA3ECDC0027FEEB /* EditBagView.swift in Sources */,
+				64815A892EA3EDDB0027FEEB /* MainView.swift in Sources */,
+				64815A812EA3EDAB0027FEEB /* AddItemPopupView.swift in Sources */,
+				64815A5C2EA3EB3A0027FEEB /* SceneDelegate.swift in Sources */,
+				64815A832EA3EDB70027FEEB /* SaveBagPopupView.swift in Sources */,
+				64815A792EA3ED750027FEEB /* RealmManager.swift in Sources */,
+				64815A6B2EA3EC7D0027FEEB /* SavedBagsView.swift in Sources */,
+				64815A5D2EA3EB3A0027FEEB /* ViewController.swift in Sources */,
+				64815A712EA3ED430027FEEB /* AddItemPopupViewForEditing.swift in Sources */,
+				64815A872EA3EDCE0027FEEB /* ChooseTrainingView.swift in Sources */,
+				64815A752EA3ED5E0027FEEB /* CurrentBagView.swift in Sources */,
+				64815A7F2EA3ED9D0027FEEB /* TrainingBagView.swift in Sources */,
+				64815A732EA3ED500027FEEB /* CurrentBagViewModel.swift in Sources */,
+				64815A6D2EA3EC990027FEEB /* EditBagViewModel.swift in Sources */,
+				64815A672EA3EC660027FEEB /* OnboardingView.swift in Sources */,
+				64815A652EA3EC5A0027FEEB /* SettingsViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		64815A552EA3EB3A0027FEEB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				64815A542EA3EB3A0027FEEB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		64815A572EA3EB3A0027FEEB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				64815A562EA3EB3A0027FEEB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		64815A4D2EA3EB2B0027FEEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LoadedBagApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FitReady;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mypackupapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		64815A4E2EA3EB2B0027FEEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LoadedBagApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FitReady;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mypackupapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		64815A4F2EA3EB2B0027FEEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W2Y3YV88F9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		64815A502EA3EB2B0027FEEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W2Y3YV88F9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		64815A342EA3EB2A0027FEEB /* Build configuration list for PBXProject "LoadedBagApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64815A4F2EA3EB2B0027FEEB /* Debug */,
+				64815A502EA3EB2B0027FEEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		64815A4C2EA3EB2B0027FEEB /* Build configuration list for PBXNativeTarget "LoadedBagApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64815A4D2EA3EB2B0027FEEB /* Debug */,
+				64815A4E2EA3EB2B0027FEEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		64815A8A2EA3EE240027FEEB /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		64815A8B2EA3EE240027FEEB /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 64815A8A2EA3EE240027FEEB /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 64815A312EA3EB2A0027FEEB /* Project object */;
+}
